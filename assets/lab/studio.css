@@ -1,0 +1,232 @@
+.showroom{position:relative;min-width:0}
+.product-pick{z-index:2;position:absolute;top:16px;left:16px;background:rgba(255,254,249,.95);padding:4px;border-radius:40px;box-shadow:0 2px 8px #112e2310}
+.product-pick button{padding:0 18px;font-size:14px;border-radius:28px;color:#173b32;font-weight:700}
+.product-pick button[aria-pressed=true]{background:#174e3e;color:#fff}
+.turntable{isolation:isolate;position:relative;aspect-ratio:1.09;border-radius:20px;overflow:hidden;background:linear-gradient(138deg,#b4c5ae 0%,#e8ebe0 42%,#d2d9c9 66%,#adbfaa 100%)}
+.turntable:before{content:'';position:absolute;inset:0;background:linear-gradient(125deg,#29483520 0%,transparent 18%,transparent 70%,#3247330f 72%,transparent 74%);filter:blur(6px)}
+.platform{position:absolute;bottom:11%;height:15%;width:54%;left:20%;border-radius:50%;background:radial-gradient(ellipse,#34342496 0 30%,#46483666 44%,transparent 70%);filter:blur(10px);transform:skewX(18deg)}
+.platform:after{content:'';position:absolute;inset:12% -62% 4% 45%;background:linear-gradient(115deg,#31452c4a,transparent);border-radius:50%;transform:rotate(-9deg)}
+.turntable canvas,.turntable .still{position:absolute;left:0;top:5%;width:100%;height:97.9%;touch-action:pan-y pinch-zoom;cursor:grab}
+.turntable canvas:focus-visible{outline-offset:-7px;border-radius:20px}
+.turntable canvas:active{cursor:grabbing}
+.front{position:absolute;bottom:16px;right:16px;color:#14352e;background:#fffef9dc;border-radius:50%;font:24px Arial}
+.pigments{display:flex;align-items:center}
+.pigments button{display:grid;place-items:center}
+.pigments button:after{content:'';background:#175349;border-radius:50%;width:26px;height:26px}
+.pigments button[data-ink=orange]:after{background:#da5927}
+.pigments button[data-ink=blue]:after{background:#243658}
+.pigments button[aria-pressed=true]:after{outline:1.5px solid var(--ink);outline-offset:3px}
+.swatch-title{font-size:13px;color:var(--copy);margin-right:10px}
+.mugshot figcaption{min-height:64px}
+@media(max-width:720px){
+.product-pick{top:10px;left:10px;padding:3px}.product-pick button{font-size:12px;min-height:40px;padding:0 12px}
+.front{bottom:10px;right:10px}.turntable canvas,.turntable .still{top:9%;height:94%}.platform{bottom:9%}
+.turntable{aspect-ratio:1.04}.mugshot figcaption{padding-top:4px}.swatch-title{font-size:12px;margin-right:0}
+}
+@media(max-width:410px){.swatch-title{position:absolute;left:10px;bottom:74px;color:#12392f;background:#fffef9c9;padding:2px 10px;border-radius:20px}}
+
+/* One short lesson in the kit. */
+.lesson{max-width:100%;width:100%;min-width:0;align-self:center;position:relative}
+.lesson>img{width:100%;height:auto;aspect-ratio:108/70;object-fit:cover;border-radius:18px}
+.lesson img{max-width:none}
+.filmbar{display:flex;align-items:center;gap:8px;padding:12px 0 0;justify-content:space-between}
+.filmbar button{display:grid;place-items:center;border:0;font:600 14px var(--sans);color:var(--ink);background:transparent;cursor:pointer;min-height:44px;min-width:44px;border-radius:32px}
+.filmbar button:not(:first-child){flex:1}
+.filmbar button[aria-pressed=true]{background:var(--paper)}
+.filmbar button.film-toggle{background:var(--active);color:var(--solid);font:18px Arial}
+.home .steps{margin-top:24px}
+.home .steps summary{padding:14px 0;font-size:clamp(16px,1.32vw,20px)}
+.home .steps summary span{font-size:20px}
+.home .steps p{font-size:15px;margin-left:0}
+.home #kit .columns{align-items:center;gap:6%;grid-template-columns: .86fr 1.14fr}
+.home .routes a{padding-top:0;border-top:0}
+.route-image{width:100%;aspect-ratio:1.65;object-fit:cover;border-radius:16px;margin-bottom:20px;background:#dfe6d6}
+.support .route-image{object-fit:contain;padding:3%}
+.home .routes a:hover .route-image{filter:brightness(1.04)}
+.video-lesson{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:5%}
+.inner .video-lesson .section-head{display:block;margin-bottom:16px}
+.inner .video-lesson .section-head>p{display:none}
+.inner .video-lesson .process-row{padding:12px 0;min-height:auto}
+.video-lesson .filmbar button[aria-pressed=true]{background:var(--tint)}
+.inner main .folded,.legacy main .folded.section-inner{padding:0;width:100%;background:var(--paper);margin:0 auto;border-top:1px solid var(--line)}
+.inner .deep-dive{width:var(--width);max-width:1280px;margin:auto}
+.inner .deep-dive>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;font:600 18px/1.5 var(--sans);padding:18px 0;cursor:pointer;color:var(--ink)}
+.inner .deep-dive>summary::-webkit-details-marker{display:none}
+.inner .deep-dive>summary:after{content:'＋';font-size:21px}
+.inner .deep-dive[open]>summary:after{content:'−'}
+.inner .deep-body{padding:20px 0 56px}
+.inner .deep-body .shell,.inner .deep-body .section-inner,.inner .syllabus,.inner .resource-article .deep-dive{width:100%;padding-top:0}
+.inner .deep-body>.shell>.section-head{margin-bottom:24px}
+.inner .highlights{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.highlights span{padding:8px 16px;background:var(--white);border:1px solid var(--line);border-radius:24px;font-size:14px}
+.syllabus{border-block:1px solid var(--line)}
+.inner main .syllabus>summary{font-size:16px;min-height:56px}
+.inner main .journey{display:grid;grid-template-columns:.76fr 2fr;gap:4%;margin-top:32px;align-items:center}
+.journey-steps{display:grid;gap:2px}
+.journey-steps button{background:transparent;text-align:left;display:flex;align-items:center;gap:16px;padding:8px 16px;color:var(--copy);font:600 16px var(--sans);min-height:48px;border:none;border-radius:10px;cursor:pointer}
+.inner main .journey-steps button span{display:inline-block;width:auto;height:auto;min-width:26px;color:inherit;background:none;margin:0;font:italic 21px var(--font-number)}
+.journey-steps button[aria-pressed=true]{color:var(--solid);background:var(--active)}
+.journey .scene{background:var(--white);display:grid;grid-template-columns:1.1fr 1fr;align-items:center;overflow:hidden;border-radius:20px;border:1px solid var(--line)}
+.journey .scene img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;background:#e1e8dd}
+.journey .scene img[src*=spins],.journey .scene img[src*=art]{object-fit:contain;padding:5%}
+.journey .scene img[src*=art]{background:white}
+.journey .scene>div{padding:clamp(22px,3vw,48px)}
+.inner main .scene h3{font:bold clamp(21px,2.3vw,34px) var(--display);margin:8px 0 18px}
+.inner main .scene p{margin:0}
+.inner main .scene small{letter-spacing:.08em;color:var(--copy)}
+.inner .wide-note{display:none}
+.inner .section-head:has(.wide-note){display:block}
+.inner main .section-head:has(.wide-note) h2 br{display:none}
+.inner .resource-summary{margin-top:12px}
+@media(prefers-reduced-motion:no-preference){
+.scene:not([hidden]),.deep-dive[open] .deep-body{animation:lab-in .36s ease-out}
+}
+@media(max-width:960px){
+.home #kit .columns,.video-lesson,.inner main .journey{grid-template-columns:1fr;gap:24px}
+.home #kit .columns .lesson{grid-row:1}
+.journey-steps{grid-template-columns:1fr 1fr}
+.journey-steps button{font-size:14px;gap:4px;padding:6px 10px}
+.inner .deep-dive>summary{font-size:16px}
+.journey .scene>div{padding:16px}
+.journey .scene{grid-template-columns:1fr 1.25fr}
+.inner main .scene h3{font-size:20px;margin:4px 0}
+.inner main .scene p{font-size:14px}
+.journey .scene img{min-height:208px}
+.inner .video-lesson{max-width:660px}
+}
+@media(max-width:380px){.filmbar{gap:2px}.filmbar button{font-size:12px}.journey-steps button{font-size:13px;padding:4px}}
+
+.inner main section.folded.section,.inner main .section-inner.folded{padding:0;background:var(--paper)}
+.inner main .folded .shell{width:100%}
+.inner .section-head .brief-note summary{font-size:15px;cursor:pointer;color:var(--active)}
+.inner .section-head .brief-note p{padding-top:12px}
+.approx{display:block;font:500 14px var(--sans);margin-top:8px;color:var(--copy)}
+.udemy .journey-steps{gap:14px}
+.udemy .journey-steps button{line-height:1.6}
+.inner .video-lesson .section-head .brief-note{display:none}
+@media(max-width:650px){
+.udemy .journey-steps{gap:8px}
+.udemy .journey-steps button{font-size:13px}
+.inner .journey .scene img{min-height:0;height:auto;align-self:center}
+}
+
+/* Keep durations and counts readable in the mentor offer. */
+.inner.mentor{--font-number:"Segoe UI",Arial,sans-serif}
+.inner.mentor main :is(.mentor-main-offer h2,#part-1 h2,.scene h3){
+  font-family:var(--sans);font-weight:700;letter-spacing:.015em;line-height:1.5;
+  font-feature-settings:normal
+}
+.inner.mentor main .mentor-main-offer h2{font-size:clamp(28px,2.35vw,34px)}
+.inner.mentor .mentor-main-offer p:not(.eyebrow){text-wrap:balance}
+.inner.mentor main .mentor-offer-summary{color:var(--ink);font:600 16px/1.8 var(--sans);gap:9px}
+.inner.mentor main .mentor-offer-summary li{padding-left:1.6em}
+.inner.mentor main .mentor-offer-summary li::before{color:var(--active)}
+.inner.mentor .mentor-main-offer .number-feature{font:inherit}
+.inner.mentor .mentor-main-offer .number-unit{font:inherit;line-height:1;margin:0}
+.inner.mentor .mentor-main-offer .number-value{
+  font:700 1.34em/.75 var(--font-number);font-size-adjust:cap-height .635;font-variant-numeric:lining-nums;
+  margin-inline:.045em;letter-spacing:0
+}
+.inner.mentor main .journey-steps .timeline-no{font:600 1.1em/1.4 var(--font-number)}
+.inner.mentor main .scene small{font:600 15px/1.6 var(--sans)}
+.inner.mentor main .scene h3{font-size:clamp(21px,2.1vw,32px)}
+.inner.mentor main .scene img{height:100%;min-height:0;object-fit:cover}
+@media(max-width:600px){
+  .inner.mentor main .mentor-offer-summary{font-size:15px}
+  .inner.mentor main #part-1 h2{font-size:clamp(20px,5.3vw,28px)}
+  .inner.mentor main .journey .scene{grid-template-columns:1fr}
+  .inner.mentor main .journey .scene img{width:100%;aspect-ratio:1.45;height:auto}
+  .inner.mentor main .scene p{font-size:15px}
+  .inner.mentor main .scene>div{padding:16px 20px 20px}
+}
+
+/* Eight chapters of the maker's story */
+.mentor .story{align-items:center}
+.mentor .story .journey-frame{touch-action:pan-y pinch-zoom;user-select:none;cursor:grab}
+.mentor .story .journey-frame:active{cursor:grabbing}
+.mentor .story .scene{position:relative;animation:none}
+.mentor .story .scene figure{position:relative;isolation:isolate;align-self:stretch;overflow:hidden;margin:0}
+.mentor .story .scene figure img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1;pointer-events:none}
+.mentor .story .scene .old-shot{position:absolute;inset:0;background:center/cover no-repeat}
+.mentor .story .scene h3{position:relative;width:fit-content;isolation:isolate}
+.mentor .story .scene h3::before{content:"";position:absolute;left:0;bottom:.09em;width:100%;height:.32em;background:#f4b84266;z-index:-1;border-radius:50% 15% 40% 20%;rotate:-1.5deg;transform-origin:left}
+.mentor .story .scene small{color:var(--active);letter-spacing:.04em}
+.mentor .story .journey-steps{gap:4px}
+.mentor .story .journey-steps button{position:relative;padding:5px 12px 5px 6px;gap:12px;border-radius:14px;font-weight:700}
+.mentor .story .journey-steps button img{width:43px;height:43px;object-fit:cover;border-radius:10px}
+.mentor main .story .journey-steps .timeline-no{min-width:15px;text-align:center}
+.mentor .story .journey-steps button[aria-pressed=true] img{outline:2px solid #fff;outline-offset:-1px}
+.story-controls{display:flex;align-items:center;gap:10px;margin:14px 0 0}
+.story-controls button,.story-close,.watch-story{color:var(--active);cursor:pointer;background:var(--white);border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;border-radius:32px;font:700 14px/1.3 var(--sans);padding:0;height:44px;}
+.story-controls .story-toggle,.watch-story{background:var(--active);border-color:transparent;color:var(--solid);gap:10px;min-width:116px}
+.story-toggle:before,.watch-story:before{content:"";width:0;height:0;border:6px solid transparent;border-left:9px solid currentColor;border-right:0}
+.story-toggle[data-playing=true]:before{width:4px;height:12px;border:solid currentColor;border-width:0 3px}
+.story-controls .story-arrow,.story-close{width:44px;font:500 23px/1 Arial,sans-serif}
+.story-track{display:flex;flex:1;gap:5px;margin:0 10px}
+.story-track i{flex:1;height:5px;border-radius:3px;overflow:hidden;background:var(--line)}
+.story-track b{display:block;height:100%;background:var(--sun);transform-origin:left}
+.story-flakes{position:absolute;left:60%;top:55%;pointer-events:none}
+.story-flakes i{display:block;position:absolute;width:7px;height:12px;border-radius:2px}
+.story-flakes i:nth-child(2n){border-radius:50%;height:7px}
+.mentor .story-display{min-width:0}
+@media(max-width:1100px){
+ .mentor .story .journey-steps button{font-size:14px;gap:7px}
+}
+@media(max-width:960px){
+ .mentor .story .journey-steps button{padding:5px;gap:6px}
+ .mentor .story .journey-steps button img{width:36px;height:36px}
+}
+@media(max-width:600px){
+ .mentor .story .journey-steps{gap:5px}
+ .mentor .story .journey-steps button{gap:4px;font-size:13px;padding:4px}
+ .mentor .story .journey-steps button img{width:32px;height:32px}
+ .mentor main .story .journey-steps .timeline-no{min-width:12px}
+ .mentor .story .scene figure img{aspect-ratio:1.45;height:auto}
+ .mentor .story .scene>div{min-height:148px}
+ .mentor .story .scene p{line-height:1.7}
+ .story-controls{gap:6px;margin-top:10px}
+ .story-controls .story-toggle{min-width:103px;font-size:13px}
+ .story-track{gap:3px;margin:0 4px}
+ .story-flakes{top:65%;left:49%}
+}
+@media(max-width:379px){
+ .mentor .story .journey-steps button img{display:none}
+ .mentor .story .journey-steps button{gap:7px;padding:6px 9px}
+}
+@media(hover:hover){
+ .mentor .story .journey-steps button:not([aria-pressed=true]):hover{background:var(--white)}
+ .story-controls button:hover,.watch-story:hover,.story-close:hover{box-shadow:0 4px 10px #13383020;border-color:var(--active)}
+}
+@keyframes chapter-in{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@keyframes photo-pop{0%{transform:rotate(-7deg) scale(.88)}60%{transform:rotate(4deg) scale(1.06)}100%{transform:none}}
+@keyframes marker{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:no-preference){
+ .mentor .story.arrived .scene:not([hidden]) :is(h3,small,p){display:block;animation:chapter-in .42s cubic-bezier(.2,.8,.2,1) both}
+ .mentor .story.arrived .scene:not([hidden]) h3{animation-delay:.07s}
+ .mentor .story.arrived .scene:not([hidden]) p{animation-delay:.14s}
+ .mentor .story.arrived .scene:not([hidden]) h3:before{animation:marker .46s .23s cubic-bezier(.22,.75,.3,1) both}
+ .mentor .story .journey-steps button{transition:background .25s,color .25s,transform .3s}
+ .mentor .story .journey-steps button img,.story-controls button,.watch-story{transition:transform .3s ease}
+ .mentor .story.arrived .journey-steps [aria-pressed=true] img{animation:photo-pop .56s ease-out}
+ .mentor .mentor-offer-summary li{animation:chapter-in .5s .12s backwards}
+ .mentor .mentor-offer-summary li:nth-child(2){animation-delay:.22s}
+ .mentor .mentor-offer-summary li:nth-child(3){animation-delay:.32s}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .mentor .story .journey-steps button:hover img{transform:scale(1.08) rotate(-4deg)}
+ .story-controls button:hover,.watch-story:hover{transform:translateY(-2px)}
+}
+
+.mentor .story .scene p{text-wrap:balance}
+.mentor .story .scene>div{min-width:0}
+@media(min-width:961px) and (max-width:1150px){.mentor .story .scene>div{padding:22px}}
+@media(prefers-reduced-motion:reduce){.mentor .story .scene:not([hidden]){animation:none}}
+
+
+.inner main .kit-note{font:500 15px/1.8 var(--sans);color:var(--copy);margin:14px 0 0;text-wrap:pretty}
+.inner main .kit-return{padding:var(--gap) 0;text-align:center;background:var(--tint)}
+.inner main .kit-return h2{font:700 clamp(21px,2.25vw,30px)/1.5 var(--sans);text-wrap:balance}
+.inner main .kit-return .button{margin-top:22px}
+.release-options{display:grid;justify-items:center;gap:12px}
+.inner .release-options .release{font:600 14px/1.6 var(--sans);color:var(--copy)}
+#unsubscribe-form[data-endpoint*="YOUR-PROJECT"]{display:none}
