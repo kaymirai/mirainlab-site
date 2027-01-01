@@ -230,3 +230,8 @@
 .release-options{display:grid;justify-items:center;gap:12px}
 .inner .release-options .release{font:600 14px/1.6 var(--sans);color:var(--copy)}
 #unsubscribe-form[data-endpoint*="YOUR-PROJECT"]{display:none}
+
+/* 実績・コピペ文 2027-01 */
+.proof-wrap{padding-block:clamp(40px,5vw,72px)}.proof{margin-block:24px}.proof dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;border-block:1px solid var(--line);padding-block:24px}.proof dl>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px}.proof dt{font-size:14px;line-height:1.6}.proof dd{margin:0;font-size:clamp(28px,3vw,40px);font-weight:700;line-height:1.2}.proof p{font-size:14px;margin-top:12px}.proof a{text-decoration:underline}
+.copy-list{display:grid;gap:24px}.copy-card{border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);scroll-margin-top:96px}.copy-card h2{margin:0 0 8px;font-size:22px}.copy-card pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.8;background:var(--tint);color:var(--ink);border-radius:12px;padding:20px;margin:16px 0}.copy-status{display:inline-block;margin-left:16px;font-size:14px}
+@media(max-width:600px){.proof dl{grid-template-columns:1fr;gap:16px}}
